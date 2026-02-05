@@ -1,0 +1,8 @@
+{
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "name": "Bothu Jobs",
+  "description": "Interview Response Assistant with credit-based real sessions and AI image editing."
+}
